@@ -1,0 +1,221 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0B0B0D">
+  <meta name="description" content="La familia Diamond Red te desea una Navidad llena de buenos momentos, unión y muchos Booyahs.">
+  <title>Feliz Navidad | Diamond Red</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="#inicio" aria-label="Diamond Red, inicio">
+        <img class="brand-logo" src="./assets/Text Logo 2025.jpg" alt="Diamond Red">
+      </a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#mensaje">Mensaje</a>
+        <a href="#logros">Logros</a>
+        <a href="#galeria">Galería</a>
+        <a class="nav-join" href="#reclutamiento">Únete al Clan <span aria-hidden="true">↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-emblem hero-emblem-fem reveal">
+          <img src="./assets/Diamond Red Logo 2026 Fem.jpg" alt="Logo femenino de Diamond Red">
+        </div>
+        <div class="hero-copy-block reveal">
+          <p class="eyebrow">Una familia. Mil historias. Una Navidad.</p>
+          <h1 id="hero-title"><span class="title-light">¡Feliz</span><br><span class="title-gold">Navidad!</span></h1>
+          <p class="hero-clan-name">Diamond Red Clan</p>
+          <p class="hero-copy">Gracias por cada Booyah, cada sala y cada batalla este año, familia. ¡Felices Fiestas y un próspero 2027!</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#mensaje">Leer mensaje navideño <span aria-hidden="true">↓</span></a>
+            <a class="button button-quiet" href="#logros">Ver logros</a>
+          </div>
+        </div>
+        <div class="hero-emblem hero-emblem-male reveal">
+          <img src="./assets/Diamond Red Logo 2026.jpg" alt="Logo DM4 Empire de Diamond Red">
+        </div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true">TEMPORADA DE CELEBRAR · 2026</div>
+    </section>
+
+    <section class="section message-section" id="mensaje">
+      <div class="section-inner message-layout">
+        <div class="message-intro reveal">
+          <p class="section-kicker">De nuestra familia para la tuya</p>
+          <h2 class="section-title">Un mensaje<br>con <span>cariño</span></h2>
+          <p>Detrás de cada partida hay personas que hacen que valga la pena volver a conectarse. Este mensaje es para ustedes.</p>
+        </div>
+        <article class="letter reveal">
+          <h2 class="letter-title">Mensaje de la Administración</h2>
+          <p>Familia Diamond Red,</p>
+          <p>En esta Navidad queremos agradecer a toda la familia Diamond Red por la <strong>lealtad, las risas, las victorias y cada sala jugada</strong> en Free Fire. Cada Booyah sabe mejor cuando lo celebramos juntos; cada derrota pesa menos cuando estamos en equipo.</p>
+          <p>Que el próximo año llegue cargado de alegría, nuevas amistades y muchos Booyahs. Gracias por hacer de este clan una familia.</p>
+          <div class="letter-sign">Con cariño, el Staff de Diamond Red.</div>
+          <div class="gift-row">
+            <button class="button button-gold" id="gift-button" type="button" aria-controls="special-quote">🎁 <span>Abrir regalo navideño</span></button>
+            <p class="special-quote" id="special-quote" aria-live="polite"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section stats-section" id="logros" aria-labelledby="stats-title">
+      <div class="section-inner">
+        <div class="stats-heading reveal">
+          <div>
+            <p class="section-kicker">Lo que construimos juntos</p>
+            <h2 class="section-title" id="stats-title">Un año de <span>recuerdos</span></h2>
+          </div>
+          <div class="current-level" aria-label="Nivel actual del clan: 5, en crecimiento">
+            <span class="current-level-value">Nivel Actual: <strong>5</strong></span>
+            <span class="current-level-status">En crecimiento</span>
+          </div>
+        </div>
+        <div class="stats-grid reveal">
+          <article class="stat"><span class="stat-value" data-count="500" data-suffix="+">0</span><span class="stat-label">BOOYAHs</span><span class="stat-detail">Victorias celebradas juntos</span></article>
+          <article class="stat"><span class="stat-value" data-count="10" data-suffix="+">0</span><span class="stat-label">Torneos ganados</span><span class="stat-detail">Cada final, una nueva historia</span></article>
+          <article class="stat"><span class="stat-value" data-count="30" data-suffix="+">0</span><span class="stat-label">Miembros activos</span><span class="stat-detail">Una familia siempre conectada</span></article>
+          <article class="stat"><span class="stat-value" data-count="300" data-suffix="+">0</span><span class="stat-label">Salas jugadas</span><span class="stat-detail">Y todavía quedan muchas más</span></article>
+        </div>
+        <article class="level-card level-history reveal">
+          <button class="level-image-button" type="button" data-lightbox-src="./assets/Level 7 Clan.jpg" data-lightbox-alt="Recuerdo histórico del clan Diamond Red cuando alcanzó el nivel 7" data-lightbox-caption="Cuando alcanzamos el Nivel 7">
+            <img class="level-image" src="./assets/Level 7 Clan.jpg" alt="Recuerdo histórico del clan Diamond Red cuando alcanzó el nivel 7" loading="lazy">
+            <span class="zoom-hint" aria-hidden="true">Ampliar imagen</span>
+          </button>
+          <div class="level-copy">
+            <p class="legacy-badge">Recuerdo clásico</p>
+            <h3>Cuando alcanzamos el Nivel 7</h3>
+            <p>Hoy somos Nivel 5 construyendo una nueva etapa, pero nunca olvidamos hasta dónde llegamos juntos. Un recuerdo de lo que fuimos y una meta que volveremos a superar en familia.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galeria">
+      <div class="section-inner">
+        <div class="gallery-head reveal">
+          <div>
+            <p class="section-kicker">Capturas, risas y escuadras</p>
+            <h2 class="section-title">Nuestra <span>galería</span></h2>
+          </div>
+          <p>Un pequeño rincón para esos momentos que merecen otra partida. Añade tus propias capturas desde el teléfono.</p>
+        </div>
+        <div class="gallery-grid reveal" id="gallery-grid">
+          <figure class="gallery-item">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/CS Captura.jpg" data-lightbox-alt="Resultado de Duelo de Escuadras clasificatoria, victoria de Diamond Red" data-lightbox-caption="Victoria en DE Clasificatoria">
+              <img class="gallery-image" src="./assets/CS Captura.jpg" alt="Resultado de Duelo de Escuadras clasificatoria, victoria de Diamond Red" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption"><span>Victoria en DE Clasificatoria</span><span>CS · 01</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/CS Captura 2.jpg" data-lightbox-alt="Captura de una partida de Duelo de Escuadras de Diamond Red" data-lightbox-caption="Trabajo en equipo en CS">
+              <img class="gallery-image" src="./assets/CS Captura 2.jpg" alt="Captura de una partida de Duelo de Escuadras de Diamond Red" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption"><span>Trabajo en equipo en CS</span><span>CS · 02</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/CS Captura 3.jpg" data-lightbox-alt="Otra victoria de Diamond Red en Duelo de Escuadras clasificatoria" data-lightbox-caption="Dominando Duelo de Escuadras">
+              <img class="gallery-image" src="./assets/CS Captura 3.jpg" alt="Otra victoria de Diamond Red en Duelo de Escuadras clasificatoria" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption"><span>Dominando Duelo de Escuadras</span><span>CS · 03</span></figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/Victoria Marco.jpg" data-lightbox-alt="Pantalla de victoria y reconocimiento a Marco como MVP" data-lightbox-caption="Victoria de Marco · MVP">
+              <img class="gallery-image" src="./assets/Victoria Marco.jpg" alt="Pantalla de victoria y reconocimiento a Marco como MVP" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption"><span>Cuadro de Victoria</span><span>MVP · 04</span></figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item-br">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/BR Captura.jpg" data-lightbox-alt="Partida de Battle Royale de Diamond Red" data-lightbox-caption="Booyah en Battle Royale">
+              <img class="gallery-image gallery-image-cover" src="./assets/BR Captura.jpg" alt="Partida de Battle Royale de Diamond Red" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption gallery-caption-br">
+              <span class="gallery-badge">BR · BATTLE ROYALE</span>
+              <span class="gallery-br-title">Booyah en Battle Royale</span>
+              <span class="gallery-br-description">Estrategia, supervivencia y trabajo en equipo en cada partida de BR.</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item gallery-item-clan-war">
+            <button class="gallery-image-button" type="button" data-lightbox-src="./assets/VS CLAN.jpg" data-lightbox-alt="Victoria de Diamond Red en enfrentamiento de clanes" data-lightbox-caption="¡Versus de Clan Ganado!">
+              <img class="gallery-image gallery-image-cover" src="./assets/VS CLAN.jpg" alt="Victoria de Diamond Red en enfrentamiento de clanes" loading="lazy">
+            </button>
+            <figcaption class="gallery-caption gallery-caption-clan-war">
+              <span class="gallery-badge gallery-badge-clan-war">VICTORIA · VS CLAN</span>
+              <span class="gallery-br-title">¡Versus de Clan Ganado!</span>
+              <span class="gallery-br-description">Defendiendo los colores de Diamond Red con estrategia y trabajo en equipo hasta asegurar la victoria.</span>
+            </figcaption>
+          </figure>
+          <div class="gallery-item upload-tile">
+            <label class="upload-label" for="photo-upload">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/><path d="M12 12v6m-3-3h6"/></svg>
+              <span>Añadir tus capturas</span><span>JPG, PNG o WEBP</span>
+            </label>
+            <input class="upload-input" id="photo-upload" type="file" accept="image/*" multiple aria-label="Seleccionar capturas para la galería">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section join-section" id="reclutamiento">
+      <div class="section-inner join-inner">
+        <div>
+          <p class="section-kicker">La próxima partida empieza aquí</p>
+          <h2 class="section-title">Te esperamos en <span>el nuevo año</span></h2>
+          <p class="join-copy">Sigamos activos y unidos en 2027. ¿Todavía no eres parte de la familia? Escríbenos y pregunta cómo unirte.</p>
+        </div>
+        <div class="join-actions">
+          <button class="button button-primary" id="copy-clan" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"/></svg>Copiar ID del Clan</button>
+          <a class="button button-quiet" href="https://wa.me/?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20unirme%20al%20clan%20Diamond%20Red%20de%20Free%20Fire." target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M20.5 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-4.8a8.4 8.4 0 1 1 16.3-3.7Z"/><path d="M8.8 8.5c.3-.6.6-.6.9-.6h.4c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.2.2-.3.4-.1.7.3.5.8 1.1 1.4 1.5.7.5 1.2.7 1.6.8.3.1.5 0 .7-.2l.7-.8c.2-.2.4-.3.7-.2l1.7.8c.3.1.4.3.4.5 0 .3-.2 1.1-.7 1.5-.5.5-1.1.7-1.8.7-.5 0-1.2-.1-2-.5-.8-.3-1.8-.9-2.8-1.9-1.2-1.1-1.9-2.4-2.1-3.2-.2-.8 0-1.6.3-2.1Z"/></svg>Consultar por WhatsApp</a>
+          <a class="button button-quiet" href="https://discord.com/" target="_blank" rel="noreferrer">Entrar a Discord ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="brand" href="#inicio" aria-label="Diamond Red, inicio"><img class="brand-logo" src="./assets/Text Logo 2025.jpg" alt="Diamond Red"></a>
+      <div class="evolution-badge" aria-label="Nuestro camino, de 2025 a 2026">
+        <img src="./assets/Diamond Red Logo 2025.jpg" alt="Emblema Diamond Red de 2025" loading="lazy">
+        <span>Nuestro camino<strong>2025 <span aria-hidden="true">→</span> 2026</strong></span>
+        <img src="./assets/Diamond Red Logo 2026.jpg" alt="Emblema Diamond Red de 2026" loading="lazy">
+      </div>
+      <div class="footer-socials" aria-label="Redes sociales">
+        <a href="https://www.tiktok.com/" target="_blank" rel="noreferrer">TikTok ↗</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+        <a href="https://wa.me/?text=Hola%2C%20Diamond%20Red" target="_blank" rel="noreferrer">WhatsApp ↗</a>
+        <a href="https://discord.com/" target="_blank" rel="noreferrer">Discord ↗</a>
+      </div>
+      <span class="footer-copy">© 2026 Clan Diamond Red - ¡Felices fiestas y muchos Booyahs!</span>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true" hidden>
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada">×</button>
+    <figure class="lightbox-content">
+      <img class="lightbox-image" id="lightbox-image" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
+
+
