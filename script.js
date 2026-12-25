@@ -14,8 +14,50 @@
     const lightboxImage = document.querySelector('#lightbox-image');
     const lightboxCaption = document.querySelector('#lightbox-caption');
     const lightboxClose = document.querySelector('#lightbox-close');
+    const backgroundMusic = document.querySelector('#bg-music');
+    const musicToggle = document.querySelector('#music-toggle');
     let toastTimer;
     let lastFocusedElement;
+
+    backgroundMusic.volume = 0.35;
+
+    function updateMusicToggle() {
+      const isPlaying = !backgroundMusic.paused;
+      musicToggle.classList.toggle('is-playing', isPlaying);
+      musicToggle.setAttribute('aria-pressed', String(isPlaying));
+      musicToggle.setAttribute('aria-label', isPlaying ? 'Pausar música navideña' : 'Reanudar música navideña');
+      musicToggle.querySelector('span').textContent = `Música ${isPlaying ? 'ON' : 'OFF'}`;
+    }
+
+    async function playBackgroundMusic() {
+      try {
+        await backgroundMusic.play();
+      } catch {
+        updateMusicToggle();
+      }
+    }
+
+    backgroundMusic.addEventListener('play', updateMusicToggle);
+    backgroundMusic.addEventListener('pause', updateMusicToggle);
+    musicToggle.addEventListener('click', () => {
+      if (backgroundMusic.paused) playBackgroundMusic();
+      else backgroundMusic.pause();
+    });
+
+    function startMusicAfterGesture(event) {
+      if (event.target.closest('#music-toggle')) return;
+      playBackgroundMusic();
+    }
+
+    function stopMusicGestureFallback() {
+      document.removeEventListener('pointerdown', startMusicAfterGesture);
+      document.removeEventListener('keydown', startMusicAfterGesture);
+    }
+
+    document.addEventListener('pointerdown', startMusicAfterGesture);
+    document.addEventListener('keydown', startMusicAfterGesture);
+    backgroundMusic.addEventListener('playing', stopMusicGestureFallback);
+    playBackgroundMusic();
 
     function openLightbox(source, alt, caption) {
       lastFocusedElement = document.activeElement;

@@ -75,6 +75,37 @@
       </div>
     </section>
 
+    <section class="section greetings-section" id="saludos" aria-labelledby="greetings-title">
+      <div class="section-inner">
+        <div class="greetings-heading reveal">
+          <p class="section-kicker">Un detalle para cada escuadra</p>
+          <h2 class="section-title" id="greetings-title">Saludos Especiales <span>de Navidad</span></h2>
+        </div>
+        <div class="greetings-grid">
+          <article class="greeting-card greeting-card-fem reveal">
+            <button class="greeting-image-button" type="button" data-lightbox-src="./assets/Saludo Chicas.jpg" data-lightbox-alt="Saludo navideño para las chicas de Diamond Red" data-lightbox-caption="Feliz Navidad, Chicas Diamond Red">
+              <img class="greeting-image" src="./assets/Saludo Chicas.jpg" alt="Saludo navideño para las chicas de Diamond Red" loading="lazy">
+              <span class="zoom-hint" aria-hidden="true">Ampliar imagen</span>
+            </button>
+            <div class="greeting-copy">
+              <p class="greeting-label">ESCUADRA FEMENINA</p>
+              <h3>Feliz Navidad, Chicas Diamond Red</h3>
+            </div>
+          </article>
+          <article class="greeting-card greeting-card-male reveal">
+            <button class="greeting-image-button" type="button" data-lightbox-src="./assets/Saludo Chicos.jpg" data-lightbox-alt="Saludo navideño para los chicos de Diamond Red" data-lightbox-caption="Feliz Navidad, Chicos Diamond Red">
+              <img class="greeting-image" src="./assets/Saludo Chicos.jpg" alt="Saludo navideño para los chicos de Diamond Red" loading="lazy">
+              <span class="zoom-hint" aria-hidden="true">Ampliar imagen</span>
+            </button>
+            <div class="greeting-copy">
+              <p class="greeting-label">ESCUADRA MASCULINA</p>
+              <h3>Feliz Navidad, Chicos Diamond Red</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="section stats-section" id="logros" aria-labelledby="stats-title">
       <div class="section-inner">
         <div class="stats-heading reveal">
@@ -205,6 +236,11 @@
       <span class="footer-copy">© 2026 Clan Diamond Red - ¡Felices fiestas y muchos Booyahs!</span>
     </div>
   </footer>
+  <audio id="bg-music" loop preload="auto" src="./assets/José Feliciano — Feliz Navidad (Letra) I wanna wish you a merry Christmas D.mp3"></audio>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Activar música navideña" aria-pressed="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+    <span>Música OFF</span>
+  </button>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagen ampliada" aria-hidden="true" hidden>
     <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Cerrar imagen ampliada">×</button>
